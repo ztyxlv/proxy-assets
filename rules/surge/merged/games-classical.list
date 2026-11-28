@@ -1,6 +1,6 @@
 # Rule Name: games-classical
-# Total Rules: 1051
-# Generated At: 2026-11-26 08:00:21 UTC+08:00
+# Total Rules: 1052
+# Generated At: 2026-11-29 06:24:07 UTC+08:00
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -307,6 +307,7 @@ DOMAIN-SUFFIX,fabricmc.net
 DOMAIN-SUFFIX,faceit-cdn.net
 DOMAIN-SUFFIX,faceit.com
 DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,fhyx.com
 DOMAIN-SUFFIX,ficgs.com
 DOMAIN-SUFFIX,fifastreet.com

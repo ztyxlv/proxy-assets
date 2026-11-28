@@ -1,6 +1,6 @@
 # Rule Name: microsoft-domain
-# Total Rules: 763
-# Generated At: 2026-11-26 08:00:14 UTC+08:00
+# Total Rules: 764
+# Generated At: 2026-11-29 06:24:00 UTC+08:00
 
 +.1drv.com
 +.1drv.ms
@@ -757,6 +757,7 @@
 +.xbx.lv
 +.yammer.com
 +.yammerusercontent.com
+aurora-customization-usw2.lithium.com
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com
 github-production-release-asset-2e65be.s3.amazonaws.com

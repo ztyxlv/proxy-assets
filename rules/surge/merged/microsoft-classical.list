@@ -1,7 +1,8 @@
 # Rule Name: microsoft-classical
-# Total Rules: 769
-# Generated At: 2026-11-26 08:00:21 UTC+08:00
+# Total Rules: 770
+# Generated At: 2026-11-29 06:24:07 UTC+08:00
 
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
