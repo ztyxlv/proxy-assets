@@ -1,6 +1,6 @@
 # Rule Name: direct-domain
-# Total Rules: 141
-# Generated At: 2026-11-30 06:31:00 UTC+08:00
+# Total Rules: 137
+# Generated At: 2026-12-04 01:53:51 UTC+08:00
 
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
@@ -95,7 +95,6 @@
 +.98.100.in-addr.arpa
 +.99.100.in-addr.arpa
 +.a.e.f.ip6.arpa
-+.acl4.ssr
 +.b.e.f.ip6.arpa
 +.d.f.ip6.arpa
 +.example
@@ -112,21 +111,16 @@
 +.localhost.ptlogin2.qq.com
 +.localhost.sec.qq.com
 +.my.router
-+.p.to
 +.peiluyou.com
 +.phicomm.me
 +.plex.direct
 +.router.ctc
-+.routerlogin.com
 +.tendawifi.com
 +.test
 +.tplinkwifi.net
-+.tplogin.cn
 +.ts.net
-+.wifi.cmcc
 +.zte.home
 asusrouter.com
-board.zash.run.place
 dash.sing-box.app
 instant.arubanetworks.com
 local.adguard.org
@@ -137,9 +131,11 @@ metacubexd.pages.dev
 miwifi.com
 oasisauth.h3c.com
 router.asus.com
+routerlogin.com
 setmeup.arubanetworks.com
 sing-box-dashboard.sagernet.org
+tplogin.cn
 www.asusrouter.com
 www.miwifi.com
+www.routerlogin.com
 yacd.metacubex.one
-zephyruso.github.io

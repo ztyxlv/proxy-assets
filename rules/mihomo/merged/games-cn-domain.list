@@ -1,7 +1,8 @@
 # Rule Name: games-cn-domain
-# Total Rules: 316
-# Generated At: 2026-11-30 06:31:00 UTC+08:00
+# Total Rules: 322
+# Generated At: 2026-12-04 01:53:51 UTC+08:00
 
++.123u.com
 +.17173.com
 +.17173cdn.com
 +.1y.com
@@ -49,6 +50,7 @@
 +.71acg.com
 +.71acg.net
 +.7k7k.com
++.7road.com
 +.99jiasu.net
 +.9game.cn
 +.9xgame.com
@@ -82,7 +84,6 @@
 +.cgyouxi.com
 +.changyou.com
 +.chunithm.wahlap.com
-+.cm.steampowered.com
 +.content.cdp.bethesda.net
 +.content.steampowered.com
 +.cowlevel.net
@@ -126,6 +127,7 @@
 +.herogame.com
 +.htjsq.com
 +.htjsq.mobi
++.huanle.com
 +.i3839.com
 +.ihykb.com
 +.img4399.com
@@ -133,7 +135,9 @@
 +.jiaoyimao.com
 +.jiasu.bohe.com
 +.juequling.com
++.juwan.com
 +.kk1.vip
++.ku25.com
 +.langrenclub.com
 +.laohu.com
 +.ldmnq.com
@@ -142,10 +146,12 @@
 +.leigod.com
 +.leigodjsq.com
 +.leyuansu.com
++.lezi.com
 +.lingxigames.com
 +.liuxing.com
 +.longtugame.com
 +.lorhf.com
++.lovengame.com
 +.ls66.cn
 +.lsplayer.com
 +.lxjiasu.com
@@ -174,7 +180,6 @@
 +.oojsq.com
 +.papegames.cn
 +.papegames.com
-+.pdl.wow.battlenet.com.cn
 +.phira.cn
 +.playcool.com
 +.qiyou.cn
@@ -182,6 +187,8 @@
 +.qq163.net
 +.rmbgame.net
 +.rpglogs.cn
++.ruyi.cn
++.sanguosha.cn
 +.sanguosha.com
 +.sdo.com
 +.seasungames.cn
@@ -191,11 +198,8 @@
 +.shyxhy.com
 +.sl916.com
 +.steam302.xyz
-+.steamchina.com
 +.steamcontent.com
 +.steampp.net
-+.steamserver.net
-+.steamusercontent.com
 +.tanwan.com
 +.testplus.cn
 +.tgk-wcaime.wahlap.com
@@ -216,6 +220,7 @@
 +.vrzwk.top
 +.wahlap.net
 +.waifushangcheng.com
++.wan.com
 +.wanmei.com
 +.wanwan4399.com
 +.we4399.com
@@ -242,6 +247,7 @@
 +.ygduoyi.com
 +.yingxiong.com
 +.yjwujian.cn
++.yokagames.com
 +.yokaverse.com
 +.youba.com
 +.yuanshen.com
@@ -252,8 +258,11 @@
 +.yysls.cn
 +.zhuoyou.com
 +.zjshulong.com
++.zt-g.com
++.ztgame.com
 +.zx.com
-7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+alibaba.cdn.steampipe.steamcontent.com
 assets1.xboxlive.cn
 assets1.xboxlive.com
 assets2.xboxlive.cn
@@ -269,12 +278,14 @@ blzdist-hs.necdn.leihuo.netease.com
 blzdist-ow.necdn.leihuo.netease.com
 blzdist-phx.necdn.leihuo.netease.com
 blzdist-wow.necdn.leihuo.netease.com
+cdn-ali.content.steamchina.com
 cdn-patch.swtor.com
+cdn-qc.content.steamchina.com
+cdn-ws.content.steamchina.com
 content-origin.steampowered.com
 dist.blizzard.com
 dl.delivery.mp.microsoft.com
 dl.steam.clngaa.com
-dl.steam.ksyna.com
 dlgarenanow-a.akamaihd.net
 download.hikarifield.co.jp
 download.xbox.com
@@ -298,7 +309,6 @@ pf-cdn-content-prod.azureedge.net
 st-bak.viv.wanwang.space
 st.dl.bscstorage.net
 st.dl.eccdnx.com
-st.dl.pinyuncloud.com
 static.hikarifield.co.jp
 steam.apac.qtlglb.com
 steam.eca.qtlglb.com
@@ -307,14 +317,10 @@ steam.ru.qtlglb.com
 steampipe-kr.akamaized.net
 steampipe-partner.akamaized.net
 steampipe.akamaized.net
-steampipe.steamcontent.tnkjmec.com
-steampowered.com.8686c.com
-steamstatic.com.8686c.com
 tlu.dl.delivery.mp.microsoft.com
 trts.baishancdnx.cn
 ubisoftconnect.eo-edgefunctions7.com
 uplaypc-s-ubisoft.cdn.ubionline.com.cn
-wmsjsteam.com
 xvcf1.xboxlive.com
 xvcf2.xboxlive.com
 xz.pphimalayanrt.com

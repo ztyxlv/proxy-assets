@@ -1,6 +1,6 @@
 # Rule Name: videos-domain
-# Total Rules: 274
-# Generated At: 2026-11-30 06:31:00 UTC+08:00
+# Total Rules: 255
+# Generated At: 2026-12-04 01:53:51 UTC+08:00
 
 +.112263.com
 +.20thcenturystudios.com
@@ -10,21 +10,13 @@
 +.abc-studios.com
 +.abc.com
 +.abcnews.com
-+.abcnews.edgesuite.net
-+.adobedtm.com
 +.adventuresbydisney.com
 +.babble.com
 +.babyzone.com
-+.bam.nr-data.net
 +.bamgrid.com
 +.bamtech.net
 +.beautyandthebeastmusical.co.uk
-+.braze.com
 +.callhulu.com
-+.cdn.optimizely.com
-+.conviva.com
-+.cookielaw.org
-+.d9.flashtalking.com
 +.detpress.com
 +.dilcdn.com
 +.disney-asia.com
@@ -51,7 +43,6 @@
 +.disney.com.tw
 +.disney.cz
 +.disney.de
-+.disney.demdex.net
 +.disney.dk
 +.disney.es
 +.disney.fi
@@ -63,7 +54,6 @@
 +.disney.io
 +.disney.it
 +.disney.my
-+.disney.my.sentry.io
 +.disney.nl
 +.disney.no
 +.disney.ph
@@ -112,7 +102,6 @@
 +.disneypeoplesurveys.com
 +.disneyplus.bn5x.net
 +.disneyplus.com
-+.disneyplus.com.ssl.sc.omtrdc.net
 +.disneyprivacycenter.com
 +.disneyredirects.com
 +.disneysrivieraresort.com
@@ -124,24 +113,18 @@
 +.disneyturkiye.com.tr
 +.disneytvajobs.com
 +.disneyworld-go.com
-+.dlp-media.com
 +.dmed.technology
-+.dssedge.com
 +.dssott.com
 +.dtci.co
 +.dtci.technology
 +.edgedatg.com
 +.espn.co.uk
 +.espn.com
-+.espn.hb.omtrdc.net
 +.espn.net
 +.espncdn.com
-+.espndotcom.tt.omtrdc.net
 +.espnqa.com
-+.execute-api.us-east-1.amazonaws.com
 +.fast.com
 +.findyourlimits.com
-+.flxvpn.net
 +.freeform.com
 +.freehulu.com
 +.fxnetwork.com
@@ -190,7 +173,6 @@
 +.hulutv.com
 +.huluusa.com
 +.joinmaidez.com
-+.js-agent.newrelic.com
 +.lucasfilm.com
 +.marvel.com
 +.marvel10thanniversary.com
@@ -210,7 +192,6 @@
 +.nationalgeographicpartners.com
 +.netflix.ca
 +.netflix.com
-+.netflix.com.au
 +.netflix.com.edgesuite.net
 +.netflix.net
 +.netflixdnstest0.com
@@ -225,7 +206,6 @@
 +.netflixdnstest8.com
 +.netflixdnstest9.com
 +.netflixinvestor.com
-+.netflixstudios.com
 +.netflixtechblog.com
 +.nflxext.com
 +.nflximg.com
@@ -235,7 +215,6 @@
 +.nflxvideo.net
 +.ngeo.com
 +.nomadlandmovie.ch
-+.onetrust.com
 +.originalhulu.com
 +.payhulu.com
 +.pixar.com
@@ -262,16 +241,18 @@
 +.thisispolaris.com
 +.tokyodisneyresort.jp
 +.tv.apple.com
-+.us-west-2.amazonaws.com
 +.waltdisneystudios.com
 +.watchdisneyfe.com
 +.watchespn.com
 +.wwwhuluplus.com
 apple-tv-plus-press.apple.com
-e13252.dscg.akamaiedge.net
-h-netflix.online-metrix.net
+disneyplus.com.ssl.sc.omtrdc.net
+espn.api.edge.bamgrid.com
+espn.hb.omtrdc.net
+espndotcom.tt.omtrdc.net
 hls-amt.itunes.apple.com
 hls.itunes.apple.com
+hulu.playback.edge.bamgrid.com
 np-edge.itunes.apple.com
 play-edge.itunes.apple.com
 tv.applemusic.com
