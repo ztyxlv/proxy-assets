@@ -1,6 +1,6 @@
 # Rule Name: cn-classical
-# Total Rules: 4761
-# Generated At: 2026-12-04 01:54:00 UTC+08:00
+# Total Rules: 4762
+# Generated At: 2026-12-05 07:00:20 UTC+08:00
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
@@ -2962,6 +2962,7 @@ IP-CIDR,163.61.178.0/23
 IP-CIDR,163.61.202.0/23
 IP-CIDR,163.61.214.0/23
 IP-CIDR,165.101.70.0/24
+IP-CIDR,165.99.4.0/24
 IP-CIDR,166.111.0.0/16
 IP-CIDR,167.139.0.0/16
 IP-CIDR,167.220.244.0/22

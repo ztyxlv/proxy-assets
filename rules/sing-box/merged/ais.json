@@ -265,6 +265,7 @@
         "anthropic",
         "antigravity",
         "claude",
+        "geminiweb-pa.clients",
         "labs.google",
         "notebooklm.google",
         "openai",
