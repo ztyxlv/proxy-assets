@@ -1,6 +1,6 @@
 # Rule Name: crypto-domain
-# Total Rules: 412
-# Generated At: 2026-12-05 07:00:12 UTC+08:00
+# Total Rules: 418
+# Generated At: 2026-12-06 06:37:20 UTC+08:00
 
 +.1inch.io
 +.1ml.com
@@ -114,6 +114,9 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.eu
++.bybit.kz
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -204,6 +207,8 @@
 +.f2pool.com
 +.fantom.foundation
 +.fantom.network
++.ffbbbdc6d3c353211fe2ba39c9f744cd.com
++.ffe390afd658c19dcbf707e0597b846d.de
 +.fiat24.com
 +.filecoin.io
 +.flare.network
@@ -393,6 +398,7 @@
 +.wisekey.com
 +.wisekey.com.hk
 +.wmtransfer.com
++.wsot2022.com
 +.wynd.network
 +.wyndlabs.ai
 +.xhpjc6-cdn-settings.appsflyersdk.com
