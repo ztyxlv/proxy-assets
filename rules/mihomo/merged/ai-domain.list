@@ -1,6 +1,6 @@
 # Rule Name: ai-domain
-# Total Rules: 217
-# Generated At: 2026-12-10 14:06:48 UTC+08:00
+# Total Rules: 219
+# Generated At: 2026-12-11 15:56:36 UTC+08:00
 
 +.agentclientprotocol.com
 +.ai.meta.com
@@ -169,6 +169,8 @@
 +.pplx.ai
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.robinfrontend-pa.googleapis.com
 +.searchgpt.com
 +.sider.ai

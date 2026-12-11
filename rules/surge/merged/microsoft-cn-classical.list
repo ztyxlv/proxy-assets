@@ -1,6 +1,6 @@
 # Rule Name: microsoft-cn-classical
-# Total Rules: 239
-# Generated At: 2026-12-10 14:06:56 UTC+08:00
+# Total Rules: 236
+# Generated At: 2026-12-11 15:56:42 UTC+08:00
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,azuremigrate.download.prss.microsoft.com
@@ -136,7 +136,6 @@ DOMAIN-SUFFIX,cn.bing.com
 DOMAIN-SUFFIX,cn.bing.net
 DOMAIN-SUFFIX,cn.mm.bing.net
 DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com
-DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,ctldl.windowsupdate.com
 DOMAIN-SUFFIX,dcg.microsoft.com
 DOMAIN-SUFFIX,ditu.live.com
@@ -183,7 +182,6 @@ DOMAIN-SUFFIX,msappproxy.cn
 DOMAIN-SUFFIX,msauth.cn
 DOMAIN-SUFFIX,msauthimages.cn
 DOMAIN-SUFFIX,mschcdn.com
-DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com
 DOMAIN-SUFFIX,msftauth.cn
 DOMAIN-SUFFIX,msftauthimages.cn
@@ -226,7 +224,6 @@ DOMAIN-SUFFIX,sovcloud-usercontent.cn
 DOMAIN-SUFFIX,sovcloud.cn
 DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
 DOMAIN-SUFFIX,storeedge.microsoft.com
-DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com
 DOMAIN-SUFFIX,th.bing.com
 DOMAIN-SUFFIX,trafficmanager.cn

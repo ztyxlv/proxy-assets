@@ -1,6 +1,6 @@
 # Rule Name: cn-domain
-# Total Rules: 108827
-# Generated At: 2026-12-10 14:06:48 UTC+08:00
+# Total Rules: 108825
+# Generated At: 2026-12-11 15:56:36 UTC+08:00
 
 +.0.zone
 +.00.net
@@ -73470,8 +73470,6 @@
 +.qweather.net
 +.qweatherapi.com
 +.qwebapp.com
-+.qwen.ai
-+.qwenlm.ai
 +.qwerdns.com
 +.qwerhost.com
 +.qwfync.com
