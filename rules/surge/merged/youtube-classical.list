@@ -1,6 +1,6 @@
 # Rule Name: youtube-classical
-# Total Rules: 184
-# Generated At: 2026-12-15 20:28:30 UTC+08:00
+# Total Rules: 185
+# Generated At: 2026-12-16 15:37:49 UTC+08:00
 
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-KEYWORD,youtube
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

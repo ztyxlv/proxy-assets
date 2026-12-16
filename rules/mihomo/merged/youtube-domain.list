@@ -1,6 +1,6 @@
 # Rule Name: youtube-domain
-# Total Rules: 177
-# Generated At: 2026-12-15 20:28:21 UTC+08:00
+# Total Rules: 178
+# Generated At: 2026-12-16 15:37:45 UTC+08:00
 
 +.ggpht.cn
 +.ggpht.com
@@ -9,6 +9,7 @@
 +.withyoutube.com
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube-ui.l.google.com
 +.youtube.ae
